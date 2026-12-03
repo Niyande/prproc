@@ -18,12 +18,12 @@ int main() {
             if (c>b && b>a) counter_wieksze++;
             if (a%2 && b%2 && c%2) counter_nieparzyste++;
         }
-        printf("prawdopodobienstwo podpunktu a: %f\%\n", (float)counter_wieksze/n);
-        printf("prawdopodobienstwo podpunktu b: %f\%\n", (float)counter_nieparzyste/n);
+        printf("prawdopodobienstwo podpunktu a: %f\%\n", (float)counter_wieksze/n*100);
+        printf("prawdopodobienstwo podpunktu b: %f\%\n", (float)counter_nieparzyste/n*100);
 
         //dla serii 1000000000 prób
-        //prawdopodobienstwo podpunktu a: 0.123486%
-        //prawdopodobienstwo podpunktu b: 0.125010%
+        //prawdopodobienstwo podpunktu a: 12.349230%
+        //prawdopodobienstwo podpunktu b: 12.499217%
         //podpunkt b jest bardziej prawdopodobny
 
 
